@@ -29,5 +29,17 @@ flutter pub get
 flutter run
 ```
 
+## Prebuilt APK
+
+A release build is checked in at `releases/striq-release.apk` for quick
+sideloading onto an Android device (enable "Install from unknown sources"
+first). It's signed with the default Android debug certificate, which is
+fine for sideloading/testing but not for a Play Store release — set up a
+proper release signing config before publishing. Rebuild it yourself with:
+
+```bash
+flutter build apk --release
+```
+
 Team crests and the player photo are drawn in-app (gradient badges / icon
 placeholders) rather than bundled as real club/player images.
